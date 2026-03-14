@@ -1,0 +1,14 @@
+{
+  "name": "bbb-scraper-nodejs-example",
+  "version": "1.0.0",
+  "description": "Node.js example showing how to scrape BBB (Better Business Bureau) using Apify",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.3",
+    "dotenv": "^16.4.5"
+  }
+}
