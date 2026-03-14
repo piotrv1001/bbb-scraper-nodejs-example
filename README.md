@@ -2,6 +2,8 @@
 
 This example shows how to extract business listings from the [Better Business Bureau (BBB)](https://www.bbb.org/) using the [BBB Advanced Scraper](https://apify.com/piotrv1001/bbb-advanced-scraper) Apify actor — no scraper code required. Just call the actor via the Apify API and get structured business data back.
 
+![BBB scraper results](bbb_results.png)
+
 ## What this example does
 
 - Calls the BBB Advanced Scraper actor with a search keyword and location
