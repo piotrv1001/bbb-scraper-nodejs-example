@@ -107,6 +107,11 @@ See [`sample-output.json`](./sample-output.json) for a full example. Each result
 
 **[Open the BBB Advanced Scraper on Apify](https://apify.com/piotrv1001/bbb-advanced-scraper)**
 
+## Related resources
+
+- [How to Scrape BBB Business Listings](https://www.falconscrape.com/blog/how-to-scrape-bbb-business-listings) — step-by-step blog post
+- [YouTube tutorial](https://youtu.be/geCa8myeYwc) — video walkthrough
+
 ## License
 
 MIT
